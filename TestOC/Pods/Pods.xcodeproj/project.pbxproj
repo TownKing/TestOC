@@ -1,0 +1,683 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 71;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1BA217B598FB72836DD81C273CF11711 /* BabyOptions.m in Sources */ = {isa = PBXBuildFile; fileRef = 1891AE33BFAC3B6073586D0C0381979E /* BabyOptions.m */; };
+		1D9BC12147A5875F84FDAFF7041F67A5 /* BabyBluetooth.h in Headers */ = {isa = PBXBuildFile; fileRef = 8AC70F7C0FF1B734B38944DBCE4B28D7 /* BabyBluetooth.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		259FF96EA9E3DE7D2B1147C793A4E0D3 /* BabyCentralManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 2A94850F5DE52431F0F90F8E1C792B51 /* BabyCentralManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4348B3F75A14D363B4E5AF6BE5427BF0 /* BabyBluetooth-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 173CA46D1C01C28D4311C74E2C6D454B /* BabyBluetooth-dummy.m */; };
+		4AE5F98D4F30566A029A4A15559A8E1A /* BabySpeaker.m in Sources */ = {isa = PBXBuildFile; fileRef = 5E1614AC953CFDFFCB085B955C11796D /* BabySpeaker.m */; };
+		5054E0EA1698FF8C5B64FEC5FF2A68FC /* BabyCallback.h in Headers */ = {isa = PBXBuildFile; fileRef = 33B082B7A03C1F2710743DDCBBCA0E69 /* BabyCallback.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		67F2F315298C4013152C168C0B82D0E7 /* Pods-TestOC-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 4ABC0B4C1A172841520B97D4E8A87588 /* Pods-TestOC-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6EACFDE9F10401F6BEDE11A6BD54087F /* BabyPeripheralManager.h in Headers */ = {isa = PBXBuildFile; fileRef = EA11B73328F5E1119491386FC4945301 /* BabyPeripheralManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		74FAB4C07C5E9A1117773EC2301892BD /* Pods-TestOC-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = B9CCA35FA0B9FB5EB87E73C7CFDE9AEA /* Pods-TestOC-dummy.m */; };
+		78A18BC721E546A75156DDFC60DEC430 /* BabyOptions.h in Headers */ = {isa = PBXBuildFile; fileRef = 6372E4B9D6D992380A74119823AAA527 /* BabyOptions.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		807AE758DD05284B83604D4B16ACEF11 /* BabyPeripheralManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 82868ED152CAA7754FFE7A6ECA464D63 /* BabyPeripheralManager.m */; };
+		92F60B32F55331084C1FEBDEC849E727 /* BabyDefine.m in Sources */ = {isa = PBXBuildFile; fileRef = 37A0DB7FF73AD58840422D9578D7BC72 /* BabyDefine.m */; };
+		9420678C4AC3A42B9594285DDC7E6F7D /* BabyDefine.h in Headers */ = {isa = PBXBuildFile; fileRef = E134BF655BE3D7AFC7B08797507A24F4 /* BabyDefine.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		9577E1A460BC965CD1B93272340FD1B4 /* BabyToy.h in Headers */ = {isa = PBXBuildFile; fileRef = AE73452C5696EC7D321ACD60196B554A /* BabyToy.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A0ED746330D8F37B79201FC5C3D985D0 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		A10C6DF857574AC47041D9A4871973B0 /* BabyRhythm.m in Sources */ = {isa = PBXBuildFile; fileRef = 4568D29B396E434645D7AC9331E50ECE /* BabyRhythm.m */; };
+		A9C378DFD7ADBF054427F47BF8FE98A9 /* BabyRhythm.h in Headers */ = {isa = PBXBuildFile; fileRef = 3E977A92170588ADD31F3F1914904B90 /* BabyRhythm.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		ACB3B3FF86475ACD2480A18B261DE9A8 /* BabyCentralManager.m in Sources */ = {isa = PBXBuildFile; fileRef = D970861AC9FD7B0EDF8E695237074405 /* BabyCentralManager.m */; };
+		B65B6E51CCA26280AB0368F2B5C5FBF1 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */; };
+		C931022B7B86F4D660820C3B8A67385C /* BabyBluetooth-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 47A6791EFEEB97DEAB8C68B151744004 /* BabyBluetooth-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		D6295E1D3D43A692FB0EA273B1A2527D /* BabySpeaker.h in Headers */ = {isa = PBXBuildFile; fileRef = F9248C633DC5FAA463F64AF12D191122 /* BabySpeaker.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E40867686201B5FDD4E842677488406A /* BabyBluetooth.m in Sources */ = {isa = PBXBuildFile; fileRef = 71409D87A3FE9C55DFC3284D159DF36B /* BabyBluetooth.m */; };
+		E6954191EEC41DED878A9F00E7143A5A /* BabyToy.m in Sources */ = {isa = PBXBuildFile; fileRef = 9B018F9725BCD08245704A35B1E437A8 /* BabyToy.m */; };
+		EEB8E9CF8EF4B1B4A8FF7FF05AE3D796 /* BabyCallback.m in Sources */ = {isa = PBXBuildFile; fileRef = E0104D605024F2BDDF3FD836A82FF4EF /* BabyCallback.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		38EF4A64716FE5EEE98E5F09776C5D69 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 25A41AE5E52F6C0CE6354B9305FD89EE;
+			remoteInfo = BabyBluetooth;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		047C797258587297DF909216BB68F00E /* BabyBluetooth.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = BabyBluetooth.modulemap; sourceTree = "<group>"; };
+		173CA46D1C01C28D4311C74E2C6D454B /* BabyBluetooth-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "BabyBluetooth-dummy.m"; sourceTree = "<group>"; };
+		1891AE33BFAC3B6073586D0C0381979E /* BabyOptions.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = BabyOptions.m; path = Classes/objc/BabyOptions.m; sourceTree = "<group>"; };
+		20642EBE9B7866AE79CC08419477FF7A /* Pods-TestOC.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-TestOC.debug.xcconfig"; sourceTree = "<group>"; };
+		2A94850F5DE52431F0F90F8E1C792B51 /* BabyCentralManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BabyCentralManager.h; path = Classes/objc/BabyCentralManager.h; sourceTree = "<group>"; };
+		33B082B7A03C1F2710743DDCBBCA0E69 /* BabyCallback.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BabyCallback.h; path = Classes/objc/BabyCallback.h; sourceTree = "<group>"; };
+		3602A0744C299D32A53DD7B4EAC532B8 /* Pods-TestOC-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-TestOC-acknowledgements.markdown"; sourceTree = "<group>"; };
+		37A0DB7FF73AD58840422D9578D7BC72 /* BabyDefine.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = BabyDefine.m; path = Classes/objc/BabyDefine.m; sourceTree = "<group>"; };
+		384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		3E977A92170588ADD31F3F1914904B90 /* BabyRhythm.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BabyRhythm.h; path = Classes/objc/BabyRhythm.h; sourceTree = "<group>"; };
+		4568D29B396E434645D7AC9331E50ECE /* BabyRhythm.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = BabyRhythm.m; path = Classes/objc/BabyRhythm.m; sourceTree = "<group>"; };
+		47A6791EFEEB97DEAB8C68B151744004 /* BabyBluetooth-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "BabyBluetooth-umbrella.h"; sourceTree = "<group>"; };
+		4ABC0B4C1A172841520B97D4E8A87588 /* Pods-TestOC-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-TestOC-umbrella.h"; sourceTree = "<group>"; };
+		5E1614AC953CFDFFCB085B955C11796D /* BabySpeaker.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = BabySpeaker.m; path = Classes/objc/BabySpeaker.m; sourceTree = "<group>"; };
+		6372E4B9D6D992380A74119823AAA527 /* BabyOptions.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BabyOptions.h; path = Classes/objc/BabyOptions.h; sourceTree = "<group>"; };
+		688427A4B64147539D6BE907903C2FC3 /* Pods-TestOC-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-TestOC-acknowledgements.plist"; sourceTree = "<group>"; };
+		6A11FDD4131E22C72F08BB14C99E246A /* BabyBluetooth.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = BabyBluetooth.debug.xcconfig; sourceTree = "<group>"; };
+		71409D87A3FE9C55DFC3284D159DF36B /* BabyBluetooth.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = BabyBluetooth.m; path = Classes/objc/BabyBluetooth.m; sourceTree = "<group>"; };
+		763A52DD1E7FC3B334E49C94604A4AD7 /* BabyBluetooth.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = BabyBluetooth.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		766988BE1A7D2405E6230F35CA97D106 /* Pods-TestOC.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-TestOC.modulemap"; sourceTree = "<group>"; };
+		82868ED152CAA7754FFE7A6ECA464D63 /* BabyPeripheralManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = BabyPeripheralManager.m; path = Classes/objc/BabyPeripheralManager.m; sourceTree = "<group>"; };
+		82C0E1BA75486164174C8714B64B69C8 /* BabyBluetooth.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = BabyBluetooth.release.xcconfig; sourceTree = "<group>"; };
+		8AC70F7C0FF1B734B38944DBCE4B28D7 /* BabyBluetooth.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BabyBluetooth.h; path = Classes/objc/BabyBluetooth.h; sourceTree = "<group>"; };
+		938E95BB908192C1E34BD3EABF28FA90 /* Pods-TestOC-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-TestOC-frameworks.sh"; sourceTree = "<group>"; };
+		96CE9052F378FE8A210BB0BE889AC252 /* Pods-TestOC-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-TestOC-Info.plist"; sourceTree = "<group>"; };
+		9B018F9725BCD08245704A35B1E437A8 /* BabyToy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = BabyToy.m; path = Classes/objc/BabyToy.m; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A67715A452F418DE36204D9AC17CBBF4 /* Pods-TestOC.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-TestOC.release.xcconfig"; sourceTree = "<group>"; };
+		AAF63D30A65AD0B123B460C260AB784A /* BabyBluetooth-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "BabyBluetooth-prefix.pch"; sourceTree = "<group>"; };
+		AE73452C5696EC7D321ACD60196B554A /* BabyToy.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BabyToy.h; path = Classes/objc/BabyToy.h; sourceTree = "<group>"; };
+		B78445F4567588CA184823690A803124 /* Pods_TestOC.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_TestOC.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B9CCA35FA0B9FB5EB87E73C7CFDE9AEA /* Pods-TestOC-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-TestOC-dummy.m"; sourceTree = "<group>"; };
+		D83DA91C2232449EF684CAFF210E32C9 /* BabyBluetooth-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "BabyBluetooth-Info.plist"; sourceTree = "<group>"; };
+		D970861AC9FD7B0EDF8E695237074405 /* BabyCentralManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = BabyCentralManager.m; path = Classes/objc/BabyCentralManager.m; sourceTree = "<group>"; };
+		E0104D605024F2BDDF3FD836A82FF4EF /* BabyCallback.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = BabyCallback.m; path = Classes/objc/BabyCallback.m; sourceTree = "<group>"; };
+		E134BF655BE3D7AFC7B08797507A24F4 /* BabyDefine.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BabyDefine.h; path = Classes/objc/BabyDefine.h; sourceTree = "<group>"; };
+		EA11B73328F5E1119491386FC4945301 /* BabyPeripheralManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BabyPeripheralManager.h; path = Classes/objc/BabyPeripheralManager.h; sourceTree = "<group>"; };
+		F9248C633DC5FAA463F64AF12D191122 /* BabySpeaker.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = BabySpeaker.h; path = Classes/objc/BabySpeaker.h; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5134B60EB58B35FC54D6FF4D55275837 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B65B6E51CCA26280AB0368F2B5C5FBF1 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FCE97009B983688ED1DB2E972F6598A3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A0ED746330D8F37B79201FC5C3D985D0 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		38894629E81C03B032A0913C37555602 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				763A52DD1E7FC3B334E49C94604A4AD7 /* BabyBluetooth.framework */,
+				B78445F4567588CA184823690A803124 /* Pods_TestOC.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		4590B866AB3627F1C0458BF16C5F38D7 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				9FDDEEF75CCC1B7A62EFF426A13B67C2 /* BabyBluetooth */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		49F8A3C1F004F4A8F15417BDF06D1787 /* Pods-TestOC */ = {
+			isa = PBXGroup;
+			children = (
+				766988BE1A7D2405E6230F35CA97D106 /* Pods-TestOC.modulemap */,
+				3602A0744C299D32A53DD7B4EAC532B8 /* Pods-TestOC-acknowledgements.markdown */,
+				688427A4B64147539D6BE907903C2FC3 /* Pods-TestOC-acknowledgements.plist */,
+				B9CCA35FA0B9FB5EB87E73C7CFDE9AEA /* Pods-TestOC-dummy.m */,
+				938E95BB908192C1E34BD3EABF28FA90 /* Pods-TestOC-frameworks.sh */,
+				96CE9052F378FE8A210BB0BE889AC252 /* Pods-TestOC-Info.plist */,
+				4ABC0B4C1A172841520B97D4E8A87588 /* Pods-TestOC-umbrella.h */,
+				20642EBE9B7866AE79CC08419477FF7A /* Pods-TestOC.debug.xcconfig */,
+				A67715A452F418DE36204D9AC17CBBF4 /* Pods-TestOC.release.xcconfig */,
+			);
+			name = "Pods-TestOC";
+			path = "Target Support Files/Pods-TestOC";
+			sourceTree = "<group>";
+		};
+		4FC230A8D9DB62665E8142B6F2C9881E /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				047C797258587297DF909216BB68F00E /* BabyBluetooth.modulemap */,
+				173CA46D1C01C28D4311C74E2C6D454B /* BabyBluetooth-dummy.m */,
+				D83DA91C2232449EF684CAFF210E32C9 /* BabyBluetooth-Info.plist */,
+				AAF63D30A65AD0B123B460C260AB784A /* BabyBluetooth-prefix.pch */,
+				47A6791EFEEB97DEAB8C68B151744004 /* BabyBluetooth-umbrella.h */,
+				6A11FDD4131E22C72F08BB14C99E246A /* BabyBluetooth.debug.xcconfig */,
+				82C0E1BA75486164174C8714B64B69C8 /* BabyBluetooth.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/BabyBluetooth";
+			sourceTree = "<group>";
+		};
+		8B9E2FF50DD279480630BF102EEF7E70 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				49F8A3C1F004F4A8F15417BDF06D1787 /* Pods-TestOC */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		9FDDEEF75CCC1B7A62EFF426A13B67C2 /* BabyBluetooth */ = {
+			isa = PBXGroup;
+			children = (
+				8AC70F7C0FF1B734B38944DBCE4B28D7 /* BabyBluetooth.h */,
+				71409D87A3FE9C55DFC3284D159DF36B /* BabyBluetooth.m */,
+				33B082B7A03C1F2710743DDCBBCA0E69 /* BabyCallback.h */,
+				E0104D605024F2BDDF3FD836A82FF4EF /* BabyCallback.m */,
+				2A94850F5DE52431F0F90F8E1C792B51 /* BabyCentralManager.h */,
+				D970861AC9FD7B0EDF8E695237074405 /* BabyCentralManager.m */,
+				E134BF655BE3D7AFC7B08797507A24F4 /* BabyDefine.h */,
+				37A0DB7FF73AD58840422D9578D7BC72 /* BabyDefine.m */,
+				6372E4B9D6D992380A74119823AAA527 /* BabyOptions.h */,
+				1891AE33BFAC3B6073586D0C0381979E /* BabyOptions.m */,
+				EA11B73328F5E1119491386FC4945301 /* BabyPeripheralManager.h */,
+				82868ED152CAA7754FFE7A6ECA464D63 /* BabyPeripheralManager.m */,
+				3E977A92170588ADD31F3F1914904B90 /* BabyRhythm.h */,
+				4568D29B396E434645D7AC9331E50ECE /* BabyRhythm.m */,
+				F9248C633DC5FAA463F64AF12D191122 /* BabySpeaker.h */,
+				5E1614AC953CFDFFCB085B955C11796D /* BabySpeaker.m */,
+				AE73452C5696EC7D321ACD60196B554A /* BabyToy.h */,
+				9B018F9725BCD08245704A35B1E437A8 /* BabyToy.m */,
+				4FC230A8D9DB62665E8142B6F2C9881E /* Support Files */,
+			);
+			path = BabyBluetooth;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				4590B866AB3627F1C0458BF16C5F38D7 /* Pods */,
+				38894629E81C03B032A0913C37555602 /* Products */,
+				8B9E2FF50DD279480630BF102EEF7E70 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				E4801F62A6B08CD9B5410329F1A18FDE /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E4801F62A6B08CD9B5410329F1A18FDE /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				384DDA2CB25005BD6479B5987C619DD4 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		16234994D109735BAE544645691A9E38 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1D9BC12147A5875F84FDAFF7041F67A5 /* BabyBluetooth.h in Headers */,
+				C931022B7B86F4D660820C3B8A67385C /* BabyBluetooth-umbrella.h in Headers */,
+				5054E0EA1698FF8C5B64FEC5FF2A68FC /* BabyCallback.h in Headers */,
+				259FF96EA9E3DE7D2B1147C793A4E0D3 /* BabyCentralManager.h in Headers */,
+				9420678C4AC3A42B9594285DDC7E6F7D /* BabyDefine.h in Headers */,
+				78A18BC721E546A75156DDFC60DEC430 /* BabyOptions.h in Headers */,
+				6EACFDE9F10401F6BEDE11A6BD54087F /* BabyPeripheralManager.h in Headers */,
+				A9C378DFD7ADBF054427F47BF8FE98A9 /* BabyRhythm.h in Headers */,
+				D6295E1D3D43A692FB0EA273B1A2527D /* BabySpeaker.h in Headers */,
+				9577E1A460BC965CD1B93272340FD1B4 /* BabyToy.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6F8BC06A62298704E2F2FC21C4263DDE /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				67F2F315298C4013152C168C0B82D0E7 /* Pods-TestOC-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		25A41AE5E52F6C0CE6354B9305FD89EE /* BabyBluetooth */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6ECE47D69571942FE582DA09B7119A8E /* Build configuration list for PBXNativeTarget "BabyBluetooth" */;
+			buildPhases = (
+				16234994D109735BAE544645691A9E38 /* Headers */,
+				184FB39A7BC9DF92D221E25282F468E1 /* Sources */,
+				5134B60EB58B35FC54D6FF4D55275837 /* Frameworks */,
+				6AC414F288FAA2DE7108236C82F5922F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BabyBluetooth;
+			productName = BabyBluetooth;
+			productReference = 763A52DD1E7FC3B334E49C94604A4AD7 /* BabyBluetooth.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		3F29EAA69507AB33152AE74AE5530812 /* Pods-TestOC */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 644F2FF135A617DA6CAA66C66EF45E55 /* Build configuration list for PBXNativeTarget "Pods-TestOC" */;
+			buildPhases = (
+				6F8BC06A62298704E2F2FC21C4263DDE /* Headers */,
+				E388624998E051E3822CC722FE2EAD27 /* Sources */,
+				FCE97009B983688ED1DB2E972F6598A3 /* Frameworks */,
+				C1F759635AA1B57E9059320D5812F1E3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				24B0D31F822EA82EC27EBD957F486803 /* PBXTargetDependency */,
+			);
+			name = "Pods-TestOC";
+			productName = Pods_TestOC;
+			productReference = B78445F4567588CA184823690A803124 /* Pods_TestOC.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = 38894629E81C03B032A0913C37555602 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				25A41AE5E52F6C0CE6354B9305FD89EE /* BabyBluetooth */,
+				3F29EAA69507AB33152AE74AE5530812 /* Pods-TestOC */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6AC414F288FAA2DE7108236C82F5922F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C1F759635AA1B57E9059320D5812F1E3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		184FB39A7BC9DF92D221E25282F468E1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E40867686201B5FDD4E842677488406A /* BabyBluetooth.m in Sources */,
+				4348B3F75A14D363B4E5AF6BE5427BF0 /* BabyBluetooth-dummy.m in Sources */,
+				EEB8E9CF8EF4B1B4A8FF7FF05AE3D796 /* BabyCallback.m in Sources */,
+				ACB3B3FF86475ACD2480A18B261DE9A8 /* BabyCentralManager.m in Sources */,
+				92F60B32F55331084C1FEBDEC849E727 /* BabyDefine.m in Sources */,
+				1BA217B598FB72836DD81C273CF11711 /* BabyOptions.m in Sources */,
+				807AE758DD05284B83604D4B16ACEF11 /* BabyPeripheralManager.m in Sources */,
+				A10C6DF857574AC47041D9A4871973B0 /* BabyRhythm.m in Sources */,
+				4AE5F98D4F30566A029A4A15559A8E1A /* BabySpeaker.m in Sources */,
+				E6954191EEC41DED878A9F00E7143A5A /* BabyToy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E388624998E051E3822CC722FE2EAD27 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				74FAB4C07C5E9A1117773EC2301892BD /* Pods-TestOC-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		24B0D31F822EA82EC27EBD957F486803 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = BabyBluetooth;
+			target = 25A41AE5E52F6C0CE6354B9305FD89EE /* BabyBluetooth */;
+			targetProxy = 38EF4A64716FE5EEE98E5F09776C5D69 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		03762A3C8F238324B55E81C3B87B34D7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 82C0E1BA75486164174C8714B64B69C8 /* BabyBluetooth.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/BabyBluetooth/BabyBluetooth-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/BabyBluetooth/BabyBluetooth-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/BabyBluetooth/BabyBluetooth.modulemap";
+				PRODUCT_MODULE_NAME = BabyBluetooth;
+				PRODUCT_NAME = BabyBluetooth;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		50DBE8BEC9E5769193F51692B66B1D69 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 20642EBE9B7866AE79CC08419477FF7A /* Pods-TestOC.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-TestOC/Pods-TestOC-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-TestOC/Pods-TestOC.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		B86D71A5E7AB53EB2C08DEA39FBD2050 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		BD5E84F7B72D348654A4D58B6BA51118 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		DF5E6DFBD5432EE7975A23025FBFC25E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6A11FDD4131E22C72F08BB14C99E246A /* BabyBluetooth.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_PREFIX_HEADER = "Target Support Files/BabyBluetooth/BabyBluetooth-prefix.pch";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Target Support Files/BabyBluetooth/BabyBluetooth-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MODULEMAP_FILE = "Target Support Files/BabyBluetooth/BabyBluetooth.modulemap";
+				PRODUCT_MODULE_NAME = BabyBluetooth;
+				PRODUCT_NAME = BabyBluetooth;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_INSTALL_OBJC_HEADER = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		F641CA1DE02F4FA60FE3899BA0BA43C1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A67715A452F418DE36204D9AC17CBBF4 /* Pods-TestOC.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				ENABLE_MODULE_VERIFIER = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = "Target Support Files/Pods-TestOC/Pods-TestOC-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 13;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-TestOC/Pods-TestOC.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BD5E84F7B72D348654A4D58B6BA51118 /* Debug */,
+				B86D71A5E7AB53EB2C08DEA39FBD2050 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		644F2FF135A617DA6CAA66C66EF45E55 /* Build configuration list for PBXNativeTarget "Pods-TestOC" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				50DBE8BEC9E5769193F51692B66B1D69 /* Debug */,
+				F641CA1DE02F4FA60FE3899BA0BA43C1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6ECE47D69571942FE582DA09B7119A8E /* Build configuration list for PBXNativeTarget "BabyBluetooth" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DF5E6DFBD5432EE7975A23025FBFC25E /* Debug */,
+				03762A3C8F238324B55E81C3B87B34D7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}
